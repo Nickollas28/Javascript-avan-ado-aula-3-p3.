@@ -1,0 +1,12 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+button {
+  margin-right: 5px;
+}
+
+.ativo {
+  background-color: #4caf50;
+  color: white;
+}
